@@ -1,0 +1,11 @@
+# Ваги моделей, адаптери й чекпоінти не зберігаємо в репозиторії
+bert-mrpc*/
+Qwen3-*/
+qwen3-*/
+ft_toxic_xlmr/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+.ipynb_checkpoints/
